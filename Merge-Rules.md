@@ -12,7 +12,11 @@ If you chose the option without creating a Pull Request for the merge, then you 
 Merge commit must have a label `[M]` and display information in the header about which and where the merge was performed.
 
 **Example of a proper merge commit:**
-> Commit title (examples below)
-> # Empty string
-> Full message about changes in merged branch placed here.
+
+<Commit title (examples below)
+<\# Empty string
+<Full message about changes in merged branch placed here.
+
+
+
 ## Main branch
